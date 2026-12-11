@@ -7,6 +7,7 @@ author_profile: true
 
 ## Preprints
 
+10. T. Fujioka, S. Gu, <i>Geodesically complete Busemann spaces of nonpositive curvature</i>, <a href="https://arxiv.org/abs/2612.16269">arXiv:2612.16269</a> (2026), 63 pages.<br>
 9. S. Gu, <i>Integer linking numbers and tameness of curves in ℝ<sup>3</sup></i>, <a href="https://arxiv.org/abs/2612.05983">arXiv:2612.05983</a> (2026), 6 pages.<br>
 8. H. Gao, S. Gu, Z. Li, J. Wang, <i>Meridional ranks of iterated Whitehead doubles</i>, <a href="https://arxiv.org/abs/2611.15673">arXiv:2611.15673</a> (2026), 44 pages.<br>
 7. T. Fujioka, S. Gu, <i>The disjoint disks property for Busemann G-spaces</i>, <a href="https://arxiv.org/abs/2609.21357">arXiv:2609.21357</a> (2026), 17 pages.<br>
