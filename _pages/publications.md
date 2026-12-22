@@ -7,6 +7,7 @@ author_profile: true
 
 ## Preprints
 
+11. S. Gu, <i>A hierarchy for closed n-cell-complements, II</i>, <a href="https://arxiv.org/abs/2612.34358">arXiv:2612.34358</a> (2026), 48 pages.<br>
 10. T. Fujioka, S. Gu, <i>Geodesically complete Busemann spaces of nonpositive curvature</i>, <a href="https://arxiv.org/abs/2612.16269">arXiv:2612.16269</a> (2026), 63 pages.<br>
 9. S. Gu, <i>Integer linking numbers and tameness of curves in ℝ<sup>3</sup></i>, <a href="https://arxiv.org/abs/2612.05983">arXiv:2612.05983</a> (2026), 6 pages.<br>
 8. H. Gao, S. Gu, Z. Li, J. Wang, <i>Meridional ranks of iterated Whitehead doubles</i>, <a href="https://arxiv.org/abs/2611.15673">arXiv:2611.15673</a> (2026), 44 pages.<br>
