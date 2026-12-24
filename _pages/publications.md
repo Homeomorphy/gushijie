@@ -20,7 +20,7 @@ author_profile: true
 
 ## Publications
 
-13. T. Fujioka, S. Gu, <a href="https://arxiv.org/abs/2504.14455"><i>Topological regularity of Busemann spaces of nonpositive curvature</i></a>, Geom. Topol., to appear.<br>
+13. T. Fujioka, S. Gu, <a href="https://arxiv.org/abs/2504.14455"><i>Topological regularity of Busemann spaces of nonpositive curvature</i></a>, Geom. Topol., to appear, 67 pages.<br>
 12. S. Gu, <i>Z-compactifiable manifolds which are not pseudo-collarable</i>, Algebr. Geom. Topol. 22 (2022), no. 7, 3459--3484. <br>
 11. S. Gu, <i>Contractible open manifolds which embed in no compact, locally connected, locally 1-connected metric space</i>, Algebr. Geom. Topol. 21 (2021), no. 3, 1327–1350.<br>
 10. S. Gu, <i>Characterization of pseudo-collarable manifolds with boundary</i>, Michigan Math. J. 69 (2020), no. 4, 733–750.<br>
